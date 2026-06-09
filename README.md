@@ -6,7 +6,7 @@ Willkommen! Dieses Repository dient als Übungsprojekt zum Lernen von Git und Gi
 
 - Einfache Taschenrechner-Funktionen
 - Gut lesbarer Code
-- Testes für alle Funktionen
+- Tests für alle Funktionen
 
 ## Installation
 
